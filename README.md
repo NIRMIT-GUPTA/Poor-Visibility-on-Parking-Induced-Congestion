@@ -114,39 +114,25 @@ Outputs:
 
 🎯 WHAT'S INCLUDED:
 
-  📁 data  ---   store the dataset here       
-  📁 images         
-  📁 processed_data ---- results
-  📄 README.md          =---      Project overview & usage
-  ⚙️ requirements.txt     ----    Python dependencies
-  📄 data_pipeline.py --- Data processing & cleaning
-  📄 analytics.py  ---   ML algorithms & impact analysis
-  📄 dashboard.py   ---   Streamlit web interface
-  📄 main.py ---- Pipeline orchestration
+ - 📁 data  ---   store the dataset here       
+ - 📁 images         
+ - 📁 processed_data ---- results
+ - 📄 README.md          =---      Project overview & usage
+ - ⚙️ requirements.txt     ----    Python dependencies
+ - 📄 data_pipeline.py --- Data processing & cleaning
+ - 📄 analytics.py  ---   ML algorithms & impact analysis
+ - 📄 dashboard.py   ---   Streamlit web interface
+ - 📄 main.py ---- Pipeline orchestration
 
 under processed data
 
-  parking_intelligence.db
-  ├─ violations table (298k+ records)
-  └─ aggregation tables (10+ derived tables)
-
-  parking_violations_cleaned.csv
-  └─ Cleaned & feature-engineered data
-
-  hotspots.csv
-  └─ Top 50 hotspots with full metadata
-
-  enforcement_recommendations.csv
-  └─ Top 15 zones with specific strategies
-
-  impact_analysis.csv
-  └─ Detailed impact metrics for all hotspots
-
-  EXECUTIVE_SUMMARY.txt
-  └─ Text-based executive summary report
-
-  pipeline_results.json
-  └─ Machine-readable JSON results
+-  parking_intelligence.db (violations table (298k+ records) and aggregation tables)
+-  parking_violations_cleaned.csv (Cleaned & feature-engineered data)
+-  hotspots.csv (Top 50 hotspots with full metadata)
+-  enforcement_recommendations.csv (Top 15 zones with specific strategies)
+-  impact_analysis.csv (Detailed impact metrics for all hotspots)
+-  EXECUTIVE_SUMMARY.txt (Text-based executive summary report)
+-  pipeline_results.json (Machine-readable JSON results)
 
 
 ### System Flow
